@@ -1,6 +1,7 @@
 ## Namarshi Palit
 
-Data Analyst · SQL, Power BI, Excel, Python · Open to roles in Toronto/GTA<br> · [LinkedIn](https://www.linkedin.com/in/namarshi-palit) · [Email](mailto:namarshi.palit.official@gmail.com)
+Data Analyst · SQL, Power BI, Excel, Python<br>
+· Open to roles in Toronto/GTA<br> · [LinkedIn](https://www.linkedin.com/in/namarshi-palit) · [Email](mailto:namarshi.palit.official@gmail.com)
 
 Master of Data Analytics (University of Niagara Falls Canada, 2026) with nearly three years of IT operations experience in SQL and Excel analysis, data reconciliation and KPI reporting. My projects focus on reporting that holds up to scrutiny: totals reconciled to source, reports tested against independently recalculated values, and definitions documented.
 
